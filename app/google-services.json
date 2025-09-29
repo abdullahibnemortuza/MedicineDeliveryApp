@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "272107007553",
+    "project_id": "medicineapp-cbd75",
+    "storage_bucket": "medicineapp-cbd75.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:272107007553:android:0b29bd85bfe1cfc42460c0",
+        "android_client_info": {
+          "package_name": "com.example.medicineapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuvf8uUNd3I_dsvCVT277s9iOk34TJFV4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
